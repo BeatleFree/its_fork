@@ -26,15 +26,19 @@ public static class ShellSort
                     {
                         a[j] = a[j - gap];
                         j -= gap;
+                        Comparisons++;
+                        Writes++;
                     }
                     else
                     {
+                        Comparisons++;
                         break;
                     }
                 }
                 if (j != i)
                 {
                     a[j] = temp;
+                    Writes++;
                 }
             }
         }
@@ -53,10 +57,13 @@ public static class ShellSort
                 {
                     a[j] = a[j - gap];
                     j -= gap;
+                    Comparisons++;
+                    Writes++;
                 }
                 if (j != i)
                 {
                     a[j] = temp;
+                    Writes++;
                 }
             }
         }
